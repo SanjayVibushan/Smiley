@@ -346,7 +346,8 @@ index.html
 
 
 ## OUTPUT
-![alt text](image.png)
+<img width="1848" height="1017" alt="Screenshot 2026-12-07 111004" src="https://github.com/user-attachments/assets/c2452d2b-ff58-4fbd-87be-688adcad7456" />
+
 
 
 ## RESULT
